@@ -82,6 +82,7 @@ Because exchange between the tool and the GM AI is copy-and-paste, you can switc
   - **Article split**: divided into article units (episode N) of roughly 5,000 characters, for posting replays. Breaks align with speech and paragraph boundaries.
   - **Bulk**: the full session text without splitting, for pasting into Obsidian and the like.
 - Replay titles follow the form "AI TRPG『(system name)』リプレイ (N)" (AI TRPG "(system name)" Replay (N)).
+- A standard "replay note" is added automatically, once, at the head of the export. The default text reads: "To preserve the live feel of the session with the AI, this replay reproduces the exchanges from the time as faithfully as possible. The AI's rules interpretations and explanations may contain errors." It is editable per campaign (clearing it removes the note), and per-session overrides are possible.
 - Rights notation and provenance (AI used, sources used) are appended automatically on export. Per-session overrides are possible.
 - Markdown bulk export, article preview, and copy are supported.
 
