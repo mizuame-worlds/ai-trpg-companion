@@ -78,9 +78,10 @@ Because exchange between the tool and the GM AI is copy-and-paste, you can switc
 
 ### Session logs and replay export
 - Chat logs with the AI GM can be pasted in and accumulated per session.
-- Two export formats, selectable at each export (which one is better varies by episode). A per-campaign default can also be kept:
+- Two export formats, selectable and saved per session (which one is better varies by episode; for example, a roughly 6,700-character session splits awkwardly, so that session alone can be set to bulk). Sessions without an individual setting follow the per-campaign default:
   - **Article split**: divided into article units (episode N) of roughly 5,000 characters, for posting replays. Breaks align with speech and paragraph boundaries.
   - **Bulk**: the full session text without splitting, for pasting into Obsidian and the like.
+- The choice applies to preview, copy, numbering, and Markdown export, and is preserved in JSON backups.
 - Replay titles follow the form "AI TRPG『(system name)』リプレイ (N)" (AI TRPG "(system name)" Replay (N)).
 - A standard "replay note" is added automatically, once, at the head of the export. The default text reads: "To preserve the live feel of the session with the AI, this replay reproduces the exchanges from the time as faithfully as possible. The AI's rules interpretations and explanations may contain errors." It is editable per campaign (clearing it removes the note), and per-session overrides are possible.
 - Rights notation and provenance (AI used, sources used) are appended automatically on export. Per-session overrides are possible.
