@@ -8,7 +8,7 @@ This is the design document for a record-keeping and refereeing tool for playing
 
 > **This is not a distribution of a finished app.** It is published so that you can hand this design document to an AI that can build apps and have it rebuilt in your own environment.
 >
-> Building and verification so far have been done with **Muse** (Meta's personal AI agent). Reproducibility with other app-generating AIs is unconfirmed.
+> Building and verification have been done with **Muse** (Meta's personal AI agent). In December 2026, a minimal rebuild from this design document was also confirmed working in **ChatGPT** (the intended approach is to start minimal and add features as they become necessary).
 >
 > This is not run as a large-scale service. The purpose is to share the design thinking behind a tool the author actually plays with, for anyone who is interested.
 
